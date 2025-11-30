@@ -21,7 +21,7 @@ export default function Container() {
     "Whatever you do make sure you make the little girl in you happy.",
     "We did not come this far to only come this far, get it?",
     "Everyday is a special day, make it count.",
-    "You are the best daughter a family can possibly have got.",
+    "You are the best daughter a family could have possibly got.",
     "We got a dream, remember?",
     "If it make you happy, does not have to make sense to others.",
     "Please dont overthink it.",
