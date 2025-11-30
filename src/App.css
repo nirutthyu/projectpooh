@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Cedarville Cursive", cursive;
+  color: rgb(166, 221, 176);
+}
+
+.liquid-ether-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
+  overflow: hidden;
+  background-color: rgb(11, 11, 11);
+}
+
+.container {
+  position: absolute;
+  z-index: 1;
+  width: 100%;
+  height: 100vh;
+  padding: 30px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.greeting {
+  font-size: 45px;
+  text-align: center;
+}
+
+.letter-text {
+  max-width: 700px;
+  margin: 20px auto;
+  font-size: 35px;
+  line-height: 1.6;
+  text-align: center;
+  padding: 0 25px;
+  word-break: break-word;
+  overflow-wrap: break-word;
+}
+
+.divider {
+  width: 60%;
+  margin: 30px auto;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.typing {
+  overflow: hidden;
+  display: inline-block;
+  white-space: nowrap; 
+  animation: typing 3s steps(50, end) forwards;
+  max-width: 100%;
+}
+
+.typing.done {
+  white-space: normal;
+}
+
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media screen and (max-width: 480px) {
+  .container {
+    padding: 15px;
+  }
+
+  .greeting {
+    font-size: 32px;
+    margin-bottom: 10px;
+  }
+
+  .letter-text {
+    font-size: 24px;
+    line-height: 1.5;
+    padding: 0 15px;
+    max-width: 90%;
+    text-indent: 0;
+  }
+
+  .divider {
+    width: 80%;
+  }
+
+  .typing {
+    white-space: normal; 
+    animation: typing 4.5s steps(40, end) forwards, fadeIn 1s ease-in 4.5s forwards;
+  }
+}
