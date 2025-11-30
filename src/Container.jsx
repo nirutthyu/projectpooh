@@ -15,7 +15,7 @@ export default function Container() {
     "Slow down, take a breath 🧘‍♀️",
     "Trust your guts, take action.",
     "Small steps every day lead to big results.",
-    "Remember to take of yourself too twin.",
+    "Remember to take care of yourself too twin.",
     "When you feel behind,remember someone is out there looking up to you!",
     "We gotta build a home champ,cmon!",
     "Whatever you do make sure you make the little girl in you happy.",
